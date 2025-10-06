@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding:0;
+}
+
+
+nav.topnav{
+    width: 100%;
+    height: auto;
+    background-color: #d18d05;
+    padding: 2%;
+    position: sticky;
+    
+}
+
+nav.topnav a{
+    display: inline-block;
+    margin-left: 12%;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+
+
+/*  */
+*{
+    box-sizing: border-box;
+}
+
+main{
+    width: 600px;
+    height: 600px;
+    margin-left: 30%;
+    margin-top: 5%;
+}
+
+input[type=text], input[type=email], textarea{
+    width: 100%;
+    padding: 5px;
+}
+
+button[type=submit]{
+    padding:10px;
+    background-color: rgb(91, 2, 2);
+    color: white;
+    border: none;
+}
+
+
+/* footer css starts */
+footer{
+    margin-top: 5%;
+    position: fixed;
+    bottom:0;
+    width: 100%;
+    background-color: rgb(241, 149, 69);;
+    padding: 2%;
+    text-align: center;
+    color: rgb(116, 3, 24);
+}
+
+/* footer css ends */

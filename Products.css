@@ -1,0 +1,72 @@
+/* navbar css start */
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav.topnav{
+    width: 100%;
+    height: auto;
+    background-color: lightcoral;
+    padding: 2%;
+    position: sticky;
+}
+
+nav.topnav a{
+    display: inline-block;
+    margin-left: 10%;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+
+/* navbar css ends */
+
+
+#title{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 70px;
+    color: rgb(31, 220, 6);
+}
+
+.mobiles{
+    margin-top: 5%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#listm{
+    text-align: center;
+    font-size: 35px;
+    padding: 36px;
+    color: rgb(213, 96, 13);
+}
+
+.mobile{
+    display: inline-block;
+    width: 350px;
+    box-shadow: 1px 1px 2px 2px rgb(119, 2, 82);
+    margin: 5%;
+}
+
+.mobile img{
+    max-width: 300px;
+    padding: 3%;
+}
+
+
+/* CSS for Footer */
+footer{
+    margin-top: 5%;
+    width: 100%;
+    background-color: rgb(241, 149, 69);
+    padding: 2%;
+    text-align: center;
+    color: rgb(116, 3, 24);
+}
+
+/* CSS for Footer ends */
